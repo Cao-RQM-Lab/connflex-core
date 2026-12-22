@@ -4,15 +4,15 @@
 
 pytest==9.2.0
 pytest-cov==7.1.0
-black==26.10.1
-ruff==0.17.3
-mypy==2.4.1
-types-shapely==2.1.0.20261030
-types-networkx==3.6.1.20261031
+black==26.12.0
+ruff==0.17.8
+mypy==2.5.0
+types-shapely==2.2.0.20261204
+types-networkx==3.7.0.20261218
 scipy-stubs==1.18.1.1
 pre-commit==4.7.0
 build==1.6.1
 twine==7.0.0
-mkdocs-material==9.8.0
+mkdocs-material==9.8.3
 mkdocstrings[python]==1.0.8
-mkdocstrings-python==2.0.10
+mkdocstrings-python==2.0.11
